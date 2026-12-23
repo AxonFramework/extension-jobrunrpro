@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> ## 📦 This repository is archived
+>
+> The JobRunr Pro extension has moved into **Axoniq Framework** and is no longer maintained here.
+> Additionally, the Axoniq team decided to disband direction integration with scheduling tools like JobRunr, in favor of having the user choose their preferred tool with scheduling guidance.
+> To bridge the gap for those who used this extension in Axon Framework 4 and need to migrate to Axon Framework 5, a dedicated legacy module is provided.
+>
+> - 💻 **Source code legacy module:** [`axoniq-legacy` module in Axoniq Framework](https://github.com/AxonIQ/axoniq-framework/tree/main/legacy-support/axoniq-legacy)
+> - 📚 **Migration Documentation:** - [Migration documentation](https://docs.axoniq.io/axon-framework-reference/development/migration/paths/)
+> - 📚 **Scheduling guide:** - [Guide towards the suggested Axon Framework 5 scheduling approach](https://docs.axoniq.io/message-scheduling-guide/latest/)
+
 # Axon Framework - JobRunr Pro Extension
 
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.axonframework.extensions.jobrunrpro/axon-jobrunrpro/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.axonframework.extensions.jobrunrpro/axon-jobrunrpro/)
